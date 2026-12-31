@@ -6,7 +6,7 @@ For the business team: check here what can be tried and what is still to come. E
 | --- | --- |
 | Not started | Nothing to check yet |
 | Partly built | Some of it works. The note says what is missing |
-| Waiting for review | Built and tested by the developers. Nobody else has checked it yet |
+| Waiting for review | Built and tested by the developers. The business has not checked it yet |
 | Accepted | The business has checked it and agrees |
 
 Nothing is accepted yet, and no school uses the product yet.
