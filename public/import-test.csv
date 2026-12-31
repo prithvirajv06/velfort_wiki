@@ -1,0 +1,14 @@
+Admission number,Name,Date of birth,Class,Section,Branch,Guardian 1 name,Guardian 1 mobile,Guardian 1 email,Guardian 1 relationship,Guardian 1 may decide,House
+T-101,Asha Test,12/04/2016,5,A,,Meena Test,98765 10001,meena@example.test,mother,yes,Blue
+T-102,Bala Test,03/09/2017,5,A,,Meena Test,98765 10001,meena@example.test,mother,yes,Blue
+T-103,Chitra Test,21/01/2016,,,,,,,,,Red
+T-104,Dev Test,07/07/2016,5,A,,Latha Test,98765 10002,,grandparent,no,Red
+T-105,Esha Test,31/02/2016,5,A,,,,,,,
+T-106,Farid Test,15/06/2016,9,Z,,,,,,,
+T-107,Gita Test,15/06/2016,5,A,,,,,,,
+T-107,Hari Test,16/06/2016,5,A,,,,,,,
+T-108,Indu Test,17/06/2016,5,A,,Mohan Test,12345,,father,yes,
+T-109,Jaya Test,18/06/2016,5,A,,Nila Test,98765 10003,,mother,yes,
+T-110,Kabir Test,19/06/2016,5,A,,Omar Test,98765 10003,,father,yes,
+T-111,Lila Test,20/06/2016,5,A,,Priya Test,98765 10004,,aunty,yes,
+T-112,,21/06/2016,5,A,,,,,,,

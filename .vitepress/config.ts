@@ -27,6 +27,17 @@ export default defineConfig({
         ],
       },
       {
+        text: 'Testing',
+        items: [
+          { text: 'Test plan', link: '/testing/TEST_PLAN' },
+          { text: '1. Schools, sign-in and staff', link: '/testing/SETUP' },
+          { text: '2. Children and guardians', link: '/testing/CHILDREN' },
+          { text: '3. Parent app', link: '/testing/APP' },
+          { text: '4. Who may see and do what', link: '/testing/ACCESS' },
+          { text: '5. Landing page and general', link: '/testing/GENERAL' },
+        ],
+      },
+      {
         text: 'How to use',
         items: [
           { text: 'School portal', link: '/guides/SCHOOL_PORTAL' },
