@@ -1,0 +1,15 @@
+{
+  "name": "velfort-wiki",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vitepress dev --open",
+    "build": "vitepress build"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  },
+  "overrides": {
+    "vite": "^6.4.6"
+  }
+}

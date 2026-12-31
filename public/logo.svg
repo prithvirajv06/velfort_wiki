@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 4 1130 1118" role="img" aria-label="Velfort">
+  <defs><clipPath id="right"><path d="M890 118L470 1092V1200H1200V0H890Z"/></clipPath></defs>
+  <circle cx="563" cy="559" r="535" fill="#07C285"/>
+  <path clip-path="url(#right)" d="M590 43a531 531 0 1 0 .1 0z" fill="#FD7314"/>
+  <circle cx="581" cy="565" r="526" fill="#fff"/>
+  <circle cx="583" cy="565" r="511" fill="#000"/>
+  <rect x="373" y="317" width="224" height="656" rx="38" transform="rotate(-30 485 645)" fill="#fff"/>
+  <path d="M577 370H920L755 666L742 474Z" fill="#249DFD" stroke="#249DFD" stroke-width="22" stroke-linejoin="round"/>
+</svg>
